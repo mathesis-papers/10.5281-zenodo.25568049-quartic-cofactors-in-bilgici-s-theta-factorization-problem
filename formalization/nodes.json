@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:bilgici-2026-question-1-quartic-theta-factorization:4:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Arith/Partitions/BilgiciThetaQuartic.lean"
+      },
+      "lineage": "collected:bilgici-2026-question-1-quartic-theta-factorization:s1",
+      "macros": {
+        "\\M": "M_{#1}",
+        "\\ev": "\\operatorname{ev}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bilgici-2026-question-1-quartic-theta-factorization",
+      "scope": "in_scope",
+      "statement": "The homogeneous quartic $Q=A(6\\M{1239}+14\\M{1157})$ has weight $9$,\nsatisfies $TQ=4Q$, and has nonzero class in $R/I_\\Theta$. In this quotient\n\\[\n                         F_{11}=S_Z Q .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic cofactors in Bilgici's theta factorization problem",
+      "toolchain": null,
+      "version": 4,
+      "work": "bilgici-2026-question-1-quartic-theta-factorization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:bilgici-2026-question-1-quartic-theta-factorization:4:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Arith/Partitions/BilgiciThetaQuartic.lean"
+      },
+      "lineage": "collected:bilgici-2026-question-1-quartic-theta-factorization:s2",
+      "macros": {
+        "\\M": "M_{#1}",
+        "\\ev": "\\operatorname{ev}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bilgici-2026-question-1-quartic-theta-factorization",
+      "scope": "in_scope",
+      "statement": "In $R$, put $Q=14V+6W$. Among homogeneous quartics $L$ of weight nine satisfying $TL=4L$,\nthe solutions of $S_ZL\\equiv F_{11}\\pmod{I_\\Theta}$ are exactly\n\\[\n L=Q+\\lambda K,\\qquad K=U+V+8W,\\quad\\lambda\\in\\mathbb F_{19}.\n\\]\nEquivalently, the coefficients at $q^9,q^{28}$ in $\\ev(L)$ are $1,17$.\nThe solutions have distinct nonzero classes and identical evaluations.\nNo single coefficient of $\\ev(L)$ suffices to recognize them in this eigenspace.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic cofactors in Bilgici's theta factorization problem",
+      "toolchain": null,
+      "version": 4,
+      "work": "bilgici-2026-question-1-quartic-theta-factorization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:bilgici-2026-question-1-quartic-theta-factorization:4:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Arith/Partitions/BilgiciThetaQuartic.lean"
+      },
+      "lineage": "collected:bilgici-2026-question-1-quartic-theta-factorization:s3",
+      "macros": {
+        "\\M": "M_{#1}",
+        "\\ev": "\\operatorname{ev}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bilgici-2026-question-1-quartic-theta-factorization",
+      "scope": "in_scope",
+      "statement": "Let $L$ be a weight-nine quartic in $R$ with $TL=4L$ and\n$S_ZL\\equiv F_{11}\\pmod{I_\\Theta}$. In the coordinates of\n\\cite[Remark~7.1]{B} on the nodal cubic over $\\mathbb F_{19}$,\n\\[\n X=SD/y^2,\\qquad Y=D^4/y^3,\\qquad Y^2+8XY=X^3,\n\\]\nthe series $\\ev(L)=q^9J$, with $J=(S^2-8yD^2)/f(y)^4$, satisfies\n\\[\n \\frac{D^2P_0^4}{y}J=\\frac YX=t,\\qquad X=t(t+8),\\qquad Y=tX.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic cofactors in Bilgici's theta factorization problem",
+      "toolchain": null,
+      "version": 4,
+      "work": "bilgici-2026-question-1-quartic-theta-factorization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:bilgici-2026-question-1-quartic-theta-factorization:4:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Arith/Partitions/BilgiciThetaQuartic.lean"
+      },
+      "lineage": "collected:bilgici-2026-question-1-quartic-theta-factorization:s4",
+      "macros": {
+        "\\M": "M_{#1}",
+        "\\ev": "\\operatorname{ev}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bilgici-2026-question-1-quartic-theta-factorization",
+      "scope": "in_scope",
+      "statement": "Let $B_r(y)$ be the components of \\cite[Table~1]{B} defined by\n$\\ev(B)=q^{30}\\sum_{r=0}^{18}q^r B_r(y)$, where $y=q^{19}$.\nPut $D=\\prod_{j=1}^9 P_j$.\nFor $0\\le r\\le18$, $r\\ne17$, neither $B_r$ nor $B_r/D$ is of the form\n$c y^v\\prod_{j=0}^9P_j^{e_j}$ for $c\\in\\mathbb F_{19}^{\\times}$ and\nintegers $v,e_j$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Quartic cofactors in Bilgici's theta factorization problem",
+      "toolchain": null,
+      "version": 4,
+      "work": "bilgici-2026-question-1-quartic-theta-factorization"
+    }
+  ]
+}

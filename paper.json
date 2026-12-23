@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 81245,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "6b3f90df6b2be4538c5bce0c0a2d11f096ed670ab9907b8efcfa9a2791fc47b0",
+      "sha256": "6b3f90df6b2be4538c5bce0c0a2d11f096ed670ab9907b8efcfa9a2791fc47b0"
+    },
+    "source": {
+      "bytes": 11089,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "d1a17d08bf3dd43568759f95c72994550f0466da411d17b3582f19f18d5b1ef6",
+      "sha256": "d1a17d08bf3dd43568759f95c72994550f0466da411d17b3582f19f18d5b1ef6"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the existence part of Bilgici's Question 1 (arXiv:2611.24516v1, §8, p. 20) by factoring the weight-eleven component of BC³ modulo the three-term theta relations. Doubling reduces the identity to thirteen orbit sums. Among weight-nine quartics with doubling eigenvalue four, the cofactors form an affine line of nineteen distinct classes. They all give the same theta series.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 4,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ab04478fab0c4b57a8c1962571964c375848dfb0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ab04478fab0c4b57a8c1962571964c375848dfb0/D5/S3/Arith/Partitions/BilgiciThetaQuartic.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 81245,
+      "sha256": "6b3f90df6b2be4538c5bce0c0a2d11f096ed670ab9907b8efcfa9a2791fc47b0",
+      "url": "/api/v1/collected-papers/bilgici-2026-question-1-quartic-theta-factorization/files/pdf?version=4"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T13:46:54.805748585Z",
+    "record": "bilgici-2026-question-1-quartic-theta-factorization",
+    "repository_name": "10.5281-zenodo.25568049-quartic-cofactors-in-bilgici-s-theta-factorization-problem",
+    "source": {
+      "bytes": 11089,
+      "sha256": "d1a17d08bf3dd43568759f95c72994550f0466da411d17b3582f19f18d5b1ef6",
+      "url": "/api/v1/collected-papers/bilgici-2026-question-1-quartic-theta-factorization/files/source?version=4"
+    },
+    "title": "Quartic cofactors in Bilgici's theta factorization problem",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T13:46:54.805748585Z",
+        "revision": "4",
+        "version": 4,
+        "version_label": null
+      }
+    ],
+    "work": "bilgici-2026-question-1-quartic-theta-factorization"
+  }
+}
