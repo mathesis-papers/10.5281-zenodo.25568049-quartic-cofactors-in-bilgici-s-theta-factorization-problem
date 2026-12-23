@@ -5,13 +5,15 @@
 We answer the existence part of Bilgici's Question 1 (arXiv:2611.24516v1, §8, p. 20) by factoring the weight-eleven component of BC³ modulo the three-term theta relations. Doubling reduces the identity to thirteen orbit sums. Among weight-nine quartics with doubling eigenvalue four, the cofactors form an affine line of nineteen distinct classes. They all give the same theta series.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25568050](https://doi.org/10.5281/zenodo.25568050)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25568049](https://doi.org/10.5281/zenodo.25568049)
 - License: CC-BY-4.0
 - Version: 4
 - Mathesis record: [bilgici-2026-question-1-quartic-theta-factorization](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bilgici-2026-question-1-quartic-theta-factorization?version=4)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Quartic cofactors in Bilgici's theta factorization problem. Mathesis, version 4. https://mathesis-omega-research.apps.chrono-ai.fun/papers/bilgici-2026-question-1-quartic-theta-factorization?version=4
+Haobo Ma, Wenlin Zhang (2026). Quartic cofactors in Bilgici's theta factorization problem. Mathesis, version 4. https://doi.org/10.5281/zenodo.25568050
 
 ## Statement progress
 
